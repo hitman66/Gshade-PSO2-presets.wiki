@@ -1,5 +1,3 @@
-# Installation
-
 - Install Gshade which you can get from [this link](https://github.com/Mortalitas/GShade-Shaders/releases).
 - Delete all those files to prevent problematic issues in PSO2 later. You can find them at `C:\Program Files (x86)\GShade\reshade-shaders\Shaders`
 

@@ -1,3 +1,7 @@
+# About
+
+This is the wiki for this package. Any content will be updated based on users feedback.
+
 # Installation
 
 - Install Gshade which you can get from [this link](https://github.com/Mortalitas/GShade-Shaders/releases).

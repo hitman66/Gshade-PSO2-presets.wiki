@@ -2,5 +2,11 @@
 
 This is the wiki for this package. Any content will be updated based on users feedback.
 
-Check the pages from this wiki for more details.
+# Content
+
+- [Installation](https://github.com/hitman66/Gshade-PSO2-presets/wiki/Installation)
+
+# Contact
+
+Contact me on discord `Hitman66#6582` for further discussion.
 

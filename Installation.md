@@ -8,6 +8,6 @@
 
 - Download this collection which you can get from [here](https://github.com/hitman66/Gshade-PSO2-presets/releases).
 - Paste the content from preset folder to the folder of your choosing.
-- You can press the `Home` button to toggle the menu up.
+- You can press the `Shift + F2` button to toggle the menu up.
 - You can change everything that you need to do from the `settings` tab.
-- After you done with what you can finally use the presets without issues.
+- You can finally use the presets without issues.

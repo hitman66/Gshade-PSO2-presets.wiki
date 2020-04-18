@@ -1,6 +1,6 @@
 # About
 
-This is the wiki for this package. Any content will be updated based on users feedback.
+This is the wiki for this package. Any content will be updated based on user feedback.
 
 # Content
 

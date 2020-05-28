@@ -9,5 +9,5 @@ This is the wiki for this package. Any content will be updated based on user fee
 
 # Contact
 
-Contact me on discord `Hitman66#6582` for further discussion.
+Contact me on discord `Hitman66#6969` for further discussion.
 

@@ -1,5 +1,5 @@
 - Install Gshade which you can get from [this link](https://github.com/Mortalitas/GShade-Shaders/releases).
-- Make sure your destination folder is set to `pso2_bin` during the installation. For NA ver. I believe you need to find it within [`Program Files\ModifiableWindowsApps\`](https://www.reddit.com/r/PSO2/comments/gryc6l/reshade_on_na/fs7gps0/)
+- Make sure your destination folder is set to `pso2_bin` during the installation. For NA ver. I believe you need to find it within [`Program Files\ModifiableWindowsApps\`](https://www.reddit.com/r/PSO2/comments/grhhxl/pso2na_pc_reshadegshade/fryzbqc/)
 - Delete all those files to prevent problematic issues in PSO2 later. You can find them at `C:\Program Files (x86)\GShade\reshade-shaders\Shaders`
 
   * DOF.fx

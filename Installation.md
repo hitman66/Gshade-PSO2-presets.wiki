@@ -9,6 +9,7 @@
 
 - Download this collection which you can get from [here](https://github.com/hitman66/Gshade-PSO2-presets/releases).
 - Paste the content from the preset folder to the folder of your choosing.
+- If the installation goes fine you should be seeing this before the game loads up
 
 ![Installation image](https://raw.githubusercontent.com/hitman66/Gshade-PSO2-presets/master/images/installation_wiki.jpg)
 

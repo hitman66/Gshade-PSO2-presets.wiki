@@ -1,6 +1,6 @@
-- For NA users, make sure you have a total control of the files within pso2_bin as in you can modify the files there without issues. Use [PSO2 tweaker](https://arks-layer.com/) if you fail to do that.
+- For NA users, make sure you have a total control of the files within pso2_bin ( location should be within [`Program Files\ModifiableWindowsApps\`](https://www.reddit.com/r/PSO2/comments/grhhxl/pso2na_pc_reshadegshade/fryzbqc/) ) as in you can modify the files there without issues. Use [PSO2 tweaker](https://arks-layer.com/) if you fail to do that instead.
 - Install Gshade which you can get from [this link](https://github.com/Mortalitas/GShade-Shaders/releases).
-- Make sure your destination folder is set to `pso2_bin` during the installation. For NA ver. I believe you need to find it within [`Program Files\ModifiableWindowsApps\`](https://www.reddit.com/r/PSO2/comments/grhhxl/pso2na_pc_reshadegshade/fryzbqc/)
+- Make sure your destination folder is set to `pso2_bin` during the installation.
 - Delete all those files to prevent problematic issues in PSO2 later. You can find them at `C:\Program Files (x86)\GShade\reshade-shaders\Shaders`
 
   * DOF.fx

@@ -17,3 +17,7 @@
 - You can press the `Shift + F2` button or whichever that being shown there to toggle the menu up.
 - You can change everything that you need to do from the `settings` tab. The extra info on how to set it up would be [here](https://drive.google.com/file/d/18TQUmdzs3sJDYNVmHDaZ_4wigJU0ul4j/).
 - You can finally use the presets without issues.
+
+***
+
+Got problems? Click [here](https://github.com/hitman66/Gshade-PSO2-presets/wiki/FAQ) and see if it helps.

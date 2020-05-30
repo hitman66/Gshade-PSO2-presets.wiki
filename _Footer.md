@@ -1,0 +1,1 @@
+Got problems? Click [here](https://github.com/hitman66/Gshade-PSO2-presets/wiki/FAQ) and see if it helps.

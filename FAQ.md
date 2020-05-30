@@ -10,5 +10,11 @@
 
 - Locate your `pso2_bin` folder, delete `d3d9.dll` ( 32-bit ) and rename `d3d11.dll` ( 64-bit ) to `d3d9.dll` or you can grab the `d3d11.dll` from the zip version of gshade and replace your d3d9 with it
 
+***
+
+3. I'm not interested on having blooms or DOF since I'm using those presets for gameplay instead. Is there any way to overcome the problem?
+
+- You can untick ADOF for cinematicDOF to remove it or you can simply use `skybane[gameplay].ini` and stick to that.
+
 
 ***

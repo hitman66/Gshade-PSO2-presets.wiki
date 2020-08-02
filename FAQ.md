@@ -18,3 +18,14 @@
 
 
 ***
+
+4. Starting from Gshade 3.0, I started to notice the weird glitch on skins, is there any way to disable them?
+
+- Disable everything by ticking this part of the menu.
+
+![Disable texture modification](https://raw.githubusercontent.com/hitman66/Gshade-PSO2-presets/master/images/disable%20texture.PNG)
+
+- Restart the game and everything should be fine afterwards
+
+
+***

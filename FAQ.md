@@ -29,3 +29,10 @@
 
 
 ***
+
+5. I had an issue regarding having error `0x76f73d63` when opening pso2 with reshade/gshade enabled. How do I get over this?
+
+- Go to `pso2.exe` file which located in `pso2_bin` folder. Right click at that file and then select properties.
+- Click `compatibility` tab and make sure you untick `Disable fullscreen optimizations` from there.
+
+***

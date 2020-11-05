@@ -1,3 +1,6 @@
+# **Note : The current build for gshade ( 3.1.2 at this time of writing ) makes the installation straightforward. Please follow their instruction instead.**
+
+
 - For NA users, make sure you have a total control of the files within pso2_bin ( location should be within [`Program Files\ModifiableWindowsApps\`](https://www.reddit.com/r/PSO2/comments/grhhxl/pso2na_pc_reshadegshade/fryzbqc/) ) as in you can modify the files there without issues. Use [PSO2 tweaker](https://arks-layer.com/) or follow the instruction [here](https://www.minitool.com/news/windows-10-games-location.html) if you fail to do so. This also applies with steam ver. of the game as well.
 - Install Gshade which you can get from [this link](https://github.com/Mortalitas/GShade-Shaders/releases).
 - Set your executable file towards `pso2.exe` which is located inside `pso2_bin` folder.
